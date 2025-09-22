@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini E-commerce</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <!-- Produtos -->
+    <div class="produtos">
+      <h2>Produtos</h2>
+      <div class="filtros">
+        <input type="text" id="buscar" placeholder="Buscar produto...">
+        <select id="categoriaFiltro">
+          <option value="">Todas categorias</option>
+        </select>
+        <select id="ordenar">
+          <option value="">Ordenar por...</option>
+          <option value="precoAsc">Preço: Menor para Maior</option>
+          <option value="precoDesc">Preço: Maior para Menor</option>
+        </select>
+        <select id="status">
+          <option value="">Todos</option>
+          <option value="estoque">Em estoque</option>
+          <option value="fora">Fora de estoque</option>
+          <option value="destaque">Destaques</option>
+        </select>
+        <input type="number" id="precoMin" placeholder="Preço mín.">
+        <input type="number" id="precoMax" placeholder="Preço máx.">
+      </div>
+      <div class="lista-produtos" id="listaProdutos"></div>
+    </div>
+
+    <!-- Carrinho -->
+    <div class="carrinho">
+      <h2>Carrinho</h2>
+      <div id="itensCarrinho"></div>
+      <div class="total" id="total">Total: R$ 0,00</div>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
